@@ -28,10 +28,11 @@ const mirageCTLineups = [
 
   {
     id: 4,
-    name: "InstaSmokeSP4",
-    type: "smoke",
-    site: "Mid",
+    name: "FlashACtSide",
+    type: "FLASH",
+    site: "A",
     description: "",
+    videoUrl:"https://youtu.be/vQ-vMIwikrY"
   },
 
   {
