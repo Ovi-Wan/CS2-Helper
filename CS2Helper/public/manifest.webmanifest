@@ -1,0 +1,19 @@
+{
+  "name": "CS2 Helper",
+  "short_name": "CS2 Helper",
+  "description": "Grenade lineups, callouts, routes and strat planning on 3D models of CS2 maps.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#17414d",
+  "theme_color": "#17414d",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Mirage T lineups", "url": "/utility/mirage/sides/t" },
+    { "name": "Plans", "url": "/plans" }
+  ]
+}

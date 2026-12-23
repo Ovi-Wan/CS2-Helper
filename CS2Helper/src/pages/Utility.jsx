@@ -1,25 +1,19 @@
-import MapCard from "../components/MapCard";
-import { maps } from "../data/mapsConfig";
+import MapPanels from "../components/MapPanels";
+import { useTheme } from "../hooks/useTheme";
+import { useTitle } from "../hooks/useTitle";
+import { panelCount } from "../lib/format";
+import { countReady } from "../lib/lineups";
+import { useStore } from "../lib/store";
 
 export default function Utility() {
+  useTheme("mirage");
+  useTitle("Lineups");
+  const { custom } = useStore();
   return (
-    <div>
-      <h1 className="page-title">Utility</h1>
-      <p className="page-subtitle">
-        <strong>Choose a map:</strong>
-      </p>
-
-      <div className="grid grid-3">
-        {maps.map((map) => (
-          <MapCard
-            key={map.id}
-            name={map.name}
-            image={map.image}
-            logo={map.logo}
-            link={`/utility/${map.id}`}
-          />
-        ))}
-      </div>
-    </div>
+    <section className="block block-wide block-top">
+      <h1>Lineups</h1>
+      <p className="lede">Choose the map you’re playing.</p>
+      <MapPanels to={(m) => `/utility/${m.id}`} detail={(m) => panelCount(countReady(m.id, custom).total)} />
+    </section>
   );
 }
